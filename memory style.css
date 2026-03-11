@@ -1,0 +1,44 @@
+/* 拍立得相框設定 */
+.polaroid {
+    background: white;
+    padding: 20px 20px 40px 20px; /* 稍微加大留白，更有質感 */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+    border: 1px solid #f0f0f0;
+    text-align: center;
+
+    /* --- 重點設定 --- */
+    width: 95%;           /* 在極小螢幕時，佔據 95% 的寬度 */
+    max-width: 500px;     /* 這是照片的「初始最大值」，你可以改成 600px 或更高 */
+    /* ---------------- */
+
+    margin: 10px;         /* 增加一點間距 */
+}
+
+.polaroid img {
+    width: 100%;          /* 圖片永遠填滿相框 */
+    height: auto;         /* 保持比例不變形 */
+    display: block;
+    border-radius: 5px;   /* 照片轉角處加一點點圓角更柔和 */
+}
+.polaroid p {
+    margin-top: 15px;
+    color: #ff5cce;            /* 顏色稍微調深一點，會更清晰 */
+    font-size: 1.1rem;
+    font-family: "Microsoft JhengHei", sans-serif;
+    
+    /* --- 加入這行 --- */
+    font-weight: bold;      /* 讓字體變粗 */
+    /* ---------------- */
+    
+    line-height: 1.6;       /* 增加行高，文字多時才不會擠在一起 */
+}
+.memory-video {
+    width: 100%;
+    aspect-ratio: 1 / 1;    /* 這裡的比例必須跟上面 img 的設定一模一樣 */
+    object-fit: cover;      /* 重要：確保影片填滿框框且不留黑邊 */
+    display: block;
+    border-radius: 5px;
+    background: #000;
+    object-position: center 8%;
+}

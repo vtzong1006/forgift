@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小紘❤️小雅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="heart" id="heartIcon">❤️</div>
+    <div id="balloon-container"></div>
+    <nav class="navbar">
+        <a href="boy.html" onclick="showPage('evolution')">🕺 紘紘進化史</a>
+        <a href="#" onclick="showPage('home')">✉️ 告白情書</a>
+        <a href="memory.html" onclick="showPage('gallery')">📷 回憶相簿</a>
+    </nav>
+    <section id="gallery-page" style="display:none;">
+        <div class="container">
+            <h1>我們的回憶</h1>
+            </div>
+    </section>
+
+    <div class="container">
+        <h1 id="title">一週年快樂，莉雅小寶貝！</h1>
+        <p id="subtitle">這是我為妳寫的情書喔~</p>
+        
+        <button class="btn" onclick="showLetter()">打開紘紘的情書</button>
+
+        <div id="letter" class="letter-content">
+            莉雅有波：
+            一眨眼，我們已經談了一年的熱戀期了，
+            還記得當初害羞的妳，不敢看我,吃飯異常拘謹,講話超級溫柔,好像一點脾氣都沒有，
+            到現在能夠大方的展現自己給我認識，能夠認識現在的你我真的好開心，
+            能夠認識如此可愛又有個性的你是我此生的榮幸。
+
+            謝謝妳出現在我的生命裡，為我的生活添加了更多的歡笑和幸福，
+            也帶領著我一起學習相處的方式一起進步，為我們帶來甜蜜蜜的愛情。
+            對我來說習慣很難養成，但默默地我習慣了每天早上傳一句早安給妳，
+            看著妳卡哇伊的臉臉和聽你每天對我說的早安，
+            讓我每天起床後都有強大的動力迎接任何難題。
+
+            這一年裡我們一起經歷了許多美好的時刻也吵了不少架，
+            但每一次的爭吵後都讓我們更了解彼此，也讓我們的感情更加深厚。
+            我們一起看比賽,逛公園,逛街,爬山,翹課,打麻將,熬夜跨年,看電影......
+            接下來還有好多好多的地方想要和妳一起去創造更多甜蜜回憶。
+            希望我們的未來，都像今天一樣幸福快樂。
+
+            永遠愛妳的紘紘
+        </div>
+    </div>
+    <audio id="loveMusic" src="lovemusic/nexttoyou.mp3"></audio>
+    <div id="hearts-container"></div>
+    <div id="balloon-container"></div>
+    <script src="memory.js"></script>
+</body>
+</html>
